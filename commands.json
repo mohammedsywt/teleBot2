@@ -1,0 +1,16 @@
+{
+  "rules": {
+    "ar": "📜 <b>القوانين</b>\n1) احترام الجميع\n2) ممنوع السبام\n3) استمتع!",
+    "en": "📜 <b>Rules</b>\n1) Respect everyone\n2) No spam\n3) Have fun!",
+    "buttons": [
+      [
+        "🌐 GitHub",
+        "https://github.com"
+      ]
+    ]
+  },
+  "contact": {
+    "ar": "📞 للتواصل: اكتب /feedback ورسالتك وبتوصل للأدمن مباشرة.",
+    "en": "📞 To contact us: type /feedback followed by your message."
+  }
+}
